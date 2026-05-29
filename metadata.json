@@ -1,0 +1,6 @@
+{
+  "name": "Gestion des Manuels Scolaires",
+  "description": "Application de gestion des manuels scolaires et cahiers d'activités avec recherche ISBN, import Charlemagne, scanner mobile de codes-barres et espace enseignants.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
